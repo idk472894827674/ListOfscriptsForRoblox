@@ -1,0 +1,1 @@
+﻿loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Universal-Hub-151-Games-keyless-49860"))()

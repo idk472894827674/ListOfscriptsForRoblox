@@ -1,0 +1,1 @@
+﻿loadstring(game:HttpGet("https://raw.githubusercontent.com/LolnotaKid/Ui-library/main/UFWBYMEVEUXCAMV1"))()
